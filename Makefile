@@ -16,4 +16,7 @@ lint:
 fmt:
 	mint run swiftformat Sources Tests
 
-.PHONY: all bootstrap hook mint lint fmt
+changelog:
+	git cliff --config cliff.toml --output CHANGELOG.md
+
+.PHONY: all bootstrap hook mint lint fmt changelog
